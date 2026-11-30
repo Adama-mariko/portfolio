@@ -141,6 +141,26 @@ export const projects: Project[] = [
 		links: [{ label: 'Code', url: github('syst-me-centralis-'), kind: 'code' }]
 	},
 	{
+		slug: 'workflow-ufhb',
+		name: 'Plateforme de workflow',
+		kind: 'Gestion de processus',
+		year: '2025',
+		categories: ['web', 'fullstack'],
+		summary:
+			'Plateforme sécurisée de gestion et d’automatisation des processus administratifs, pour un projet de l’Université Félix Houphouët-Boigny.',
+		mission:
+			'Gérer et automatiser les processus administratifs dans une plateforme sécurisée, pour un projet de l’Université Félix Houphouët-Boigny (2024 — 2025).',
+		role: 'Développeur principal',
+		highlights: [
+			'Gestion et automatisation des processus administratifs',
+			'Architecture séparée : front Next.js et back Laravel',
+			'Plateforme sécurisée'
+		],
+		stack: ['nextjs', 'laravel'],
+		links: [],
+		private: true
+	},
+	{
 		slug: 'registre-vigiles',
 		name: 'Registre numérique des vigiles',
 		kind: 'Web et mobile',
