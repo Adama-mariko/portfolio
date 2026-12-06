@@ -38,7 +38,9 @@
 				<span class="label">// objectif</span>
 				<span class="goal-icon"><Target size={22} /></span>
 				<h3>{studyGoal.title}</h3>
-				<p>{studyGoal.text}</p>
+				{#each studyGoal.paragraphs as paragraph}
+					<p>{paragraph}</p>
+				{/each}
 			</aside>
 		</div>
 	</div>

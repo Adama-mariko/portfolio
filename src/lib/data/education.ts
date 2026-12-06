@@ -31,6 +31,9 @@ export const education: Education[] = [
 
 /** Projet d'études, mis en avant pour les candidatures (Campus France). */
 export const studyGoal = {
-	title: 'Poursuivre mes études en France',
-	text: "Après ma Licence 2 à l'UVCI, je souhaite poursuivre en Licence 3 puis en Master en génie logiciel ou réseaux en France, pour consolider une pratique professionnelle déjà engagée dans la fintech par une formation académique exigeante."
+	title: 'Mon objectif',
+	paragraphs: [
+		'Mon objectif est de devenir ingénieur en génie logiciel, puis de créer mon propre cabinet d’expertise informatique en Côte d’Ivoire, pour accompagner les entreprises et les administrations dans leur transformation numérique.',
+		'Chaque projet me rapproche de cet objectif : aujourd’hui dans la fintech, avec des solutions de paiement Mobile Money et carte, et à travers les applications web et mobiles que je conçois sur mesure, en partant toujours des besoins réels de chaque client.'
+	]
 };
